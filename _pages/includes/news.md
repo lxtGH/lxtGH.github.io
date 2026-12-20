@@ -1,5 +1,7 @@
 # 📝 News
 
+- 2026.12.17: VideoZeroBench and PerceptionDLM are in ICLR-2027. Invited as an area char for ICCV-2027, ICML-2027, and UAI-2027 in one day.
+
 - 2026.09.20: Several works on NeurIPS-2026.
 
 - 2026.07.20: Sa2VA on PAMI-2026! Pixel-SAIL on COLM-2026! Checkout our new visual RL work, [UniVR](https://maverickren.github.io/UniVR.github.io/).
