@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Xiangtai Li"
-description              : "Researcher in Multi-modal Learning and Computer Vision"
+description              : "Researcher in Multimodal Learning and Computer Vision"
 repository               : "lxtGH/lxtGH.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Xiangtai Li"
   avatar           : "images/lxt_personal_phd_year_4.png"
-  bio              : "PhD in PKU"
+  bio              : "PhD from Peking University"
   location         : "Singapore"
   employer         :
   pubmed           : 
